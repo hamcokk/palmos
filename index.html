@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Absensi Karyawan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>Absensi Karyawan</h1>
+
+<select id="nama">
+<option>Budi</option><option>Siti</option><option>Andi</option><option>Rina</option>
+</select>
+
+<select id="outlet">
+<option>TKP</option><option>BLURU</option><option>GWAY</option>
+</select>
+
+<select id="status">
+<option>Masuk</option><option>Pulang</option><option>Izin</option><option>Sakit</option><option>Cuti</option>
+</select>
+
+<video id="video" autoplay></video>
+<canvas id="canvas" style="display:none;"></canvas>
+
+<button onclick="absen()">Kirim Absensi</button>
+<p id="hasil"></p>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
